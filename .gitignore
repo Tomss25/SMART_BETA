@@ -1,0 +1,30 @@
+# Cache Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Ambienti virtuali
+.venv/
+venv/
+env/
+
+# File Excel scaricati
+*.xlsx
+*.xls
+
+# File di log
+*.log
+
+# Playwright
+playwright-report/
+*.png
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
